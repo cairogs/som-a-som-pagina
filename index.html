@@ -71,6 +71,13 @@ h2{font-size:25px;line-height:1.15;font-weight:900;text-align:center;margin-bott
 .fn span{display:block;font-size:14px;font-weight:900;line-height:1.25;margin-top:2px}
 .fn.on{border-color:var(--azul);background:var(--azul);color:#fff;box-shadow:0 5px 0 #0E1B45}
 .fn.on b{color:var(--amarelo)}
+/* fotos família */
+.leque{position:relative;height:300px;margin:18px auto 6px;max-width:320px}
+.leque img{position:absolute;left:50%;top:10px;width:210px;aspect-ratio:4/5;object-fit:cover;border:6px solid #fff;border-radius:18px;box-shadow:0 12px 26px rgba(14,27,69,.25);transition:transform .7s cubic-bezier(.3,.7,.2,1),opacity .7s;margin-left:-105px}
+.leque .p0{z-index:4;transform:rotate(-2deg)}
+.leque .p1{z-index:3;transform:translateX(58px) rotate(7deg) scale(.9)}
+.leque .p2{z-index:2;transform:translateX(-58px) rotate(-8deg) scale(.88)}
+.leque .p3{z-index:1;transform:translateY(-6px) scale(.8);opacity:.7}
 /* passos app */
 .passos{display:grid;gap:14px;margin-top:16px}
 .passo{background:#fff;border:2px solid var(--borda);border-radius:22px;padding:14px;display:flex;gap:14px;align-items:center}
@@ -195,6 +202,20 @@ footer{text-align:center;font-size:12px;color:var(--suave);padding:24px 0 32px}
       <div class="fns"><button class="fn on" data-v="f-teste.mp4"><b>1. Teste</b><span>Marque a idade e a troca</span></button><button class="fn" data-v="f-treine.mp4"><b>2. Treine</b><span>O app monta a trilha do som certo</span></button><button class="fn" data-v="f-brinque.mp4"><b>3. Brinque</b><span>Ele joga e ganha estrelinha</span></button><button class="fn" data-v="f-acompanhe.mp4"><b>4. Acompanhe</b><span>O relatório sai pronto pro fono</span></button></div>
     </div>
     <p class="nota">Funciona no celular, sem baixar nada. O progresso fica salvo só no seu aparelho.</p>
+  </div>
+</section>
+
+<!-- 3b. FAMÍLIAS -->
+<section>
+  <div class="wrap">
+    <h2>10 minutinhos por dia, <span class="mark">juntinhos</span></h2>
+    <p class="sub">Vira brincadeira, não obrigação.</p>
+    <div class="leque" id="leque">
+      <img class="p0" src="familia-4.webp" alt="Mãe e filho usando o app no sofá" loading="lazy">
+      <img class="p1" src="familia-1.webp" alt="Pai e filha usando o app" loading="lazy">
+      <img class="p2" src="familia-3.webp" alt="Mãe e filho usando o app na mesa" loading="lazy">
+      <img class="p3" src="familia-2.webp" alt="Mãe e filho rindo com o app" loading="lazy">
+    </div>
   </div>
 </section>
 
@@ -402,6 +423,7 @@ b.onclick=()=>{document.getElementById('vslBox').classList.remove('fechado');v.m
 let fim;try{fim=+sessionStorage.getItem('somFim')}catch(e){}if(!fim||fim<Date.now()){fim=Date.now()+15*60e3;try{sessionStorage.setItem('somFim',fim)}catch(e){}}
 const t=()=>{let q=Math.max(0,(fim-Date.now())/1e3|0);document.getElementById('cdMin').textContent=z(q/60|0)+':'+z(q%60);};t();setInterval(t,1000);})();
 document.querySelectorAll('.fn').forEach(b=>b.onclick=()=>{document.querySelectorAll('.fn').forEach(x=>x.classList.remove('on'));b.classList.add('on');const dv=document.getElementById('demoV');dv.src=b.dataset.v;dv.play().catch(()=>{});});
+(()=>{const L=[...document.querySelectorAll('#leque img')];let o=[0,1,2,3];const g=()=>{o.push(o.shift());L.forEach((im,i)=>im.className='p'+o.indexOf(i));};setInterval(g,2600);document.getElementById('leque').onclick=g;})();
 const tr=document.getElementById('trilho');Promise.all([...tr.querySelectorAll('img')].map(i=>i.decode?i.decode().catch(()=>{}):0)).then(()=>tr.classList.add('on'));setTimeout(()=>tr.classList.add('on'),2500);
 const pop=document.getElementById('pop');
 document.getElementById('abrirPop').onclick=()=>pop.classList.add('on');
