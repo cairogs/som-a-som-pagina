@@ -164,6 +164,7 @@ footer{text-align:center;font-size:12px;color:var(--suave);padding:24px 0 32px}
 .pop ul{list-style:none;text-align:left;display:grid;gap:6px;margin:12px 0 4px;font-size:15px}
 .pop .semb{display:block;margin-top:14px;font-size:14px;color:var(--suave)}
 </style>
+<script>try{history.scrollRestoration='manual'}catch(e){}if(location.hash)history.replaceState(null,'',location.pathname+location.search);addEventListener('load',()=>setTimeout(()=>scrollTo(0,0),0));</script>
 </head>
 <body>
 
@@ -182,7 +183,7 @@ footer{text-align:center;font-size:12px;color:var(--suave);padding:24px 0 32px}
       <button class="som" id="ativarSom"><i>▶</i>APERTE AQUI PARA ASSISTIR<small>🔊 vídeo curto com som</small></button>
     </div>
 
-    <a class="cta" href="#planos">QUERO O SOM A SOM</a>
+    <a class="cta" href="#bonus">QUERO O SOM A SOM</a>
   </div>
 </header>
 
@@ -191,7 +192,6 @@ footer{text-align:center;font-size:12px;color:var(--suave);padding:24px 0 32px}
   <div class="wrap">
     <h2>Veja por dentro antes de comprar</h2>
         <div class="carrossel"><div class="trilho" id="trilho"><figure><img src="tela-detector.jpg" alt="Detector por idade" loading="eager"><figcaption>Teste: é normal para a idade?</figcaption></figure><figure><img src="tela-trilha.jpg" alt="Trilha do som" loading="eager"><figcaption>15 palavras por som, em 3 níveis</figcaption></figure><figure><img src="tela-ouvir.jpg" alt="Ouvir a palavra" loading="eager"><figcaption>O app fala a palavra</figcaption></figure><figure><img src="tela-jogo.jpg" alt="Jogo" loading="eager"><figcaption>Jogo: toque na figura certa</figcaption></figure><figure><img src="tela-progresso.jpg" alt="Progresso" loading="eager"><figcaption>Estrelinhas e relatório</figcaption></figure><figure aria-hidden="true"><img src="tela-detector.jpg" alt="Detector por idade" loading="eager"><figcaption>Teste: é normal para a idade?</figcaption></figure><figure aria-hidden="true"><img src="tela-trilha.jpg" alt="Trilha do som" loading="eager"><figcaption>15 palavras por som, em 3 níveis</figcaption></figure><figure aria-hidden="true"><img src="tela-ouvir.jpg" alt="Ouvir a palavra" loading="eager"><figcaption>O app fala a palavra</figcaption></figure><figure aria-hidden="true"><img src="tela-jogo.jpg" alt="Jogo" loading="eager"><figcaption>Jogo: toque na figura certa</figcaption></figure><figure aria-hidden="true"><img src="tela-progresso.jpg" alt="Progresso" loading="eager"><figcaption>Estrelinhas e relatório</figcaption></figure><figure aria-hidden="true"><img src="tela-detector.jpg" alt="Detector por idade" loading="eager"><figcaption>Teste: é normal para a idade?</figcaption></figure><figure aria-hidden="true"><img src="tela-trilha.jpg" alt="Trilha do som" loading="eager"><figcaption>15 palavras por som, em 3 níveis</figcaption></figure><figure aria-hidden="true"><img src="tela-ouvir.jpg" alt="Ouvir a palavra" loading="eager"><figcaption>O app fala a palavra</figcaption></figure><figure aria-hidden="true"><img src="tela-jogo.jpg" alt="Jogo" loading="eager"><figcaption>Jogo: toque na figura certa</figcaption></figure><figure aria-hidden="true"><img src="tela-progresso.jpg" alt="Progresso" loading="eager"><figcaption>Estrelinhas e relatório</figcaption></figure></div></div>
-    <a class="cta" href="#planos">QUERO ESSE APP</a>
   </div>
 </section>
 
@@ -219,6 +219,7 @@ footer{text-align:center;font-size:12px;color:var(--suave);padding:24px 0 32px}
       <img class="p2" src="familia-3.webp" alt="Mãe e filho usando o app na mesa" loading="lazy">
       <img class="p3" src="familia-2.webp" alt="Mãe e filho rindo com o app" loading="lazy">
     </div>
+    <a class="cta" href="#bonus">QUERO ESSE APP</a>
   </div>
 </section>
 
@@ -417,6 +418,9 @@ const pop=document.getElementById('pop');
 document.getElementById('abrirPop').onclick=()=>pop.classList.add('on');
 document.getElementById('fecharPop').onclick=()=>pop.classList.remove('on');
 pop.onclick=e=>{if(e.target===pop)pop.classList.remove('on');};
+</script>
+<script>
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const el=document.querySelector(a.getAttribute('href'));if(!el)return;e.preventDefault();el.scrollIntoView({behavior:'smooth'});});
 </script>
 </body>
 </html>
