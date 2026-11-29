@@ -17,7 +17,7 @@ img,video{max-width:100%;display:block}
 section{padding:44px 0}
 .alt{background:var(--fundo)}
 .rot{display:inline-block;background:var(--azul-claro);color:var(--azul);font-size:13px;font-weight:900;padding:6px 12px;border-radius:99px;margin-bottom:12px}
-h1{font-size:29px;line-height:1.12;font-weight:900;text-align:center}
+h1{font-size:35px;line-height:1.08;letter-spacing:-.5px;font-weight:900;text-align:center}
 h2{font-size:25px;line-height:1.15;font-weight:900;text-align:center;margin-bottom:10px}
 .mark{background:var(--amarelo);padding:0 6px;border-radius:6px}
 .sub{font-size:16px;color:var(--suave);line-height:1.45;margin:10px 0 18px;text-align:center}
@@ -30,10 +30,15 @@ h2{font-size:25px;line-height:1.15;font-weight:900;text-align:center;margin-bott
 .topo{padding:26px 0 36px}
 .logo{display:flex;align-items:center;justify-content:center;gap:8px;font-weight:900;font-size:20px;color:var(--azul);margin-bottom:4px}
 .logo i{font-style:normal;background:var(--azul);border-radius:12px;width:34px;height:34px;display:grid;place-items:center;font-size:19px}
+.sub-topo{font-size:14px;color:var(--suave);line-height:1.4;margin:10px 0 0;text-align:center}
 .linha{text-align:center;font-size:13px;color:var(--suave);margin-bottom:16px}
 .vsl{position:relative;border-radius:24px;overflow:hidden;background:#0E1B45;aspect-ratio:9/16;max-height:620px;margin:18px auto 0;box-shadow:0 16px 36px rgba(22,58,156,.25)}
 .vsl video{width:100%;height:100%;object-fit:cover}
-.vsl .som{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);background:var(--amarelo);border:0;font:inherit;font-weight:900;font-size:15px;padding:12px 18px;border-radius:99px;cursor:pointer;box-shadow:0 4px 0 var(--amarelo-esc)}
+.vsl video{transition:filter .3s}
+.vsl.fechado video{filter:blur(7px) brightness(.75);transform:scale(1.08)}
+.vsl .som{position:absolute;inset:0;margin:auto;width:78%;height:max-content;background:var(--amarelo);border:0;font:inherit;font-weight:900;font-size:21px;line-height:1.2;padding:22px 16px;border-radius:24px;cursor:pointer;box-shadow:0 6px 0 var(--amarelo-esc),0 14px 30px rgba(0,0,0,.35);animation:pulso 1.6s infinite;color:var(--texto)}
+.vsl .som i{display:block;font-style:normal;font-size:46px;margin-bottom:6px}
+.vsl .som small{display:block;font-size:13px;font-weight:700;margin-top:6px;opacity:.8}
 .lista{list-style:none;display:grid;gap:10px;margin:18px 0 4px}
 .lista li{display:flex;gap:10px;font-size:16px;align-items:flex-start}
 .lista li b{color:var(--verde-esc)}
@@ -42,11 +47,12 @@ h2{font-size:25px;line-height:1.15;font-weight:900;text-align:center;margin-bott
 .stats b{display:block;font-size:22px;color:var(--azul)}
 /* carrossel */
 .carrossel{overflow:hidden;margin:6px -18px 4px;padding:6px 0 12px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-.trilho{display:flex;gap:12px;width:max-content;animation:rolar 22s linear infinite;pointer-events:none}
-.trilho figure{flex:0 0 220px;background:#fff;border:2px solid var(--borda);border-radius:22px;overflow:hidden}
+.trilho{display:flex;width:max-content;will-change:transform;transform:translate3d(0,0,0);animation:rolar 30s linear infinite;animation-play-state:paused;pointer-events:none;backface-visibility:hidden}
+.trilho.on{animation-play-state:running}
+.trilho figure{flex:0 0 200px;margin-right:12px;background:#fff;border:2px solid var(--borda);border-radius:22px;overflow:hidden}
 .trilho figure img{aspect-ratio:390/700;object-fit:cover;object-position:top;width:100%}
 .trilho figcaption{font-size:13px;color:var(--suave);padding:8px 10px;text-align:center}
-@keyframes rolar{to{transform:translateX(calc(-50% - 6px))}}
+@keyframes rolar{from{transform:translate3d(0,0,0)}to{transform:translate3d(-33.3333%,0,0)}}
 /* passos app */
 .passos{display:grid;gap:14px;margin-top:16px}
 .passo{background:#fff;border:2px solid var(--borda);border-radius:22px;padding:14px;display:flex;gap:14px;align-items:center}
@@ -136,31 +142,16 @@ footer{text-align:center;font-size:12px;color:var(--suave);padding:24px 0 32px}
 <!-- 1. TOPO -->
 <header class="topo">
   <div class="wrap">
-    <div class="centro"><span class="rot">Para pais de crianças que trocam sons na fala</span></div>
     <div class="logo"><i>🚀</i>Som a Som</div>
-    <p class="linha">App + atividades ilustradas + jogos</p>
     <h1><span class="mark">+150 atividades</span> para ajudar seu filho a parar de trocar letras na fala</h1>
-    <p class="sub">Pare de procurar dica solta na internet. O app mostra se a troca é normal para a idade e entrega o treino certo, 10 minutos por dia.</p>
+    <p class="sub-topo">10 minutos por dia, brincando, no celular.</p>
 
-    <!-- MINI VSL (mockup) -->
-    <div class="vsl">
-      <video id="vsl" src="vsl.mp4" poster="vsl-capa.jpg" playsinline muted autoplay loop preload="metadata"></video>
-      <button class="som" id="ativarSom">🔊 Toque para ouvir</button>
+    <div class="vsl fechado" id="vslBox">
+      <video id="vsl" src="vsl.mp4" poster="vsl-capa.jpg" playsinline muted autoplay loop preload="auto"></video>
+      <button class="som" id="ativarSom"><i>▶</i>APERTE AQUI PARA ASSISTIR<small>🔊 vídeo curto com som</small></button>
     </div>
 
-    <ul class="lista">
-      <li><b>✓</b>Teste rápido: a troca é normal para a idade?</li>
-      <li><b>✓</b>120 atividades com figuras nos 8 sons mais trocados</li>
-      <li><b>✓</b>20 jogos de rima e sílaba + 10 historinhas</li>
-      <li><b>✓</b>Relatório para levar ao fono</li>
-    </ul>
-    <a class="cta" href="#bonus">QUERO O SOM A SOM</a>
-    <a class="link2" href="#planos">Ver a oferta · acesso na hora</a>
-    <a class="link2" href="#maleta">Ver tudo o que vem no app ↓</a>
-    <div class="stats">
-      <div><b>150</b>atividades</div><div><b>8</b>sons</div><div><b>10</b>min/dia</div><div><b>7</b>dias de garantia</div>
-    </div>
-    <p class="nota">O acesso chega no seu e-mail logo após o pagamento.</p>
+    <a class="cta" href="#planos">QUERO O SOM A SOM</a>
   </div>
 </header>
 
@@ -168,19 +159,7 @@ footer{text-align:center;font-size:12px;color:var(--suave);padding:24px 0 32px}
 <section class="alt">
   <div class="wrap">
     <h2>Veja por dentro antes de comprar</h2>
-    <p class="sub">Telas reais do app</p>
-    <div class="carrossel"><div class="trilho">
-<figure><img src="tela-detector.jpg" alt="Detector por idade"><figcaption>Teste: é normal para a idade?</figcaption></figure>
-      <figure><img src="tela-trilha.jpg" alt="Trilha do som"><figcaption>15 palavras por som, em 3 níveis</figcaption></figure>
-      <figure><img src="tela-ouvir.jpg" alt="Ouvir a palavra"><figcaption>O app fala a palavra</figcaption></figure>
-      <figure><img src="tela-jogo.jpg" alt="Jogo"><figcaption>Jogo: toque na figura certa</figcaption></figure>
-      <figure><img src="tela-progresso.jpg" alt="Progresso"><figcaption>Estrelinhas e relatório</figcaption></figure>
-<figure aria-hidden="true"><img src="tela-detector.jpg" alt="Detector por idade"><figcaption>Teste: é normal para a idade?</figcaption></figure>
-      <figure aria-hidden="true"><img src="tela-trilha.jpg" alt="Trilha do som"><figcaption>15 palavras por som, em 3 níveis</figcaption></figure>
-      <figure aria-hidden="true"><img src="tela-ouvir.jpg" alt="Ouvir a palavra"><figcaption>O app fala a palavra</figcaption></figure>
-      <figure aria-hidden="true"><img src="tela-jogo.jpg" alt="Jogo"><figcaption>Jogo: toque na figura certa</figcaption></figure>
-      <figure aria-hidden="true"><img src="tela-progresso.jpg" alt="Progresso"><figcaption>Estrelinhas e relatório</figcaption></figure>
-    </div></div>
+        <div class="carrossel"><div class="trilho" id="trilho"><figure><img src="tela-detector.jpg" alt="Teste por idade" loading="eager" decoding="async" width="390" height="700"></figure><figure><img src="tela-trilha.jpg" alt="Trilha do som" loading="eager" decoding="async" width="390" height="700"></figure><figure><img src="tela-ouvir.jpg" alt="Ouvir a palavra" loading="eager" decoding="async" width="390" height="700"></figure><figure><img src="tela-jogo.jpg" alt="Jogo" loading="eager" decoding="async" width="390" height="700"></figure><figure><img src="tela-progresso.jpg" alt="Progresso" loading="eager" decoding="async" width="390" height="700"></figure><figure aria-hidden="true"><img src="tela-detector.jpg" alt="Teste por idade" loading="eager" decoding="async" width="390" height="700"></figure><figure aria-hidden="true"><img src="tela-trilha.jpg" alt="Trilha do som" loading="eager" decoding="async" width="390" height="700"></figure><figure aria-hidden="true"><img src="tela-ouvir.jpg" alt="Ouvir a palavra" loading="eager" decoding="async" width="390" height="700"></figure><figure aria-hidden="true"><img src="tela-jogo.jpg" alt="Jogo" loading="eager" decoding="async" width="390" height="700"></figure><figure aria-hidden="true"><img src="tela-progresso.jpg" alt="Progresso" loading="eager" decoding="async" width="390" height="700"></figure><figure aria-hidden="true"><img src="tela-detector.jpg" alt="Teste por idade" loading="eager" decoding="async" width="390" height="700"></figure><figure aria-hidden="true"><img src="tela-trilha.jpg" alt="Trilha do som" loading="eager" decoding="async" width="390" height="700"></figure><figure aria-hidden="true"><img src="tela-ouvir.jpg" alt="Ouvir a palavra" loading="eager" decoding="async" width="390" height="700"></figure><figure aria-hidden="true"><img src="tela-jogo.jpg" alt="Jogo" loading="eager" decoding="async" width="390" height="700"></figure><figure aria-hidden="true"><img src="tela-progresso.jpg" alt="Progresso" loading="eager" decoding="async" width="390" height="700"></figure></div></div>
     <a class="cta" href="#planos">QUERO ESSE APP</a>
   </div>
 </section>
@@ -398,7 +377,8 @@ footer{text-align:center;font-size:12px;color:var(--suave);padding:24px 0 32px}
 
 <script>
 const v=document.getElementById('vsl'), b=document.getElementById('ativarSom');
-b.onclick=()=>{v.muted=false;v.loop=false;v.currentTime=0;v.play();b.remove();};
+b.onclick=()=>{document.getElementById('vslBox').classList.remove('fechado');v.muted=false;v.loop=false;v.currentTime=0;v.play();b.remove();};
+const tr=document.getElementById('trilho');Promise.all([...tr.querySelectorAll('img')].map(i=>i.decode?i.decode().catch(()=>{}):0)).then(()=>tr.classList.add('on'));setTimeout(()=>tr.classList.add('on'),2500);
 const pop=document.getElementById('pop');
 document.getElementById('abrirPop').onclick=()=>pop.classList.add('on');
 document.getElementById('fecharPop').onclick=()=>pop.classList.remove('on');
