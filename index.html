@@ -147,7 +147,6 @@ footer{text-align:center;font-size:12px;color:var(--suave);padding:24px 0 32px}
 <body>
 
 <!-- 0. URGÊNCIA -->
-<div class="urg1"><b>OFERTA DE LANÇAMENTO</b><span class="pill">SÓ HOJE</span><span class="cd" id="cdDia">--h --m --s</span></div>
 <div class="urg2">OFERTA VÁLIDA SOMENTE HOJE, <span id="hoje"></span><small>Termina em <span id="cdMin">15:00</span></small></div>
 
 <!-- 1. TOPO -->
@@ -391,8 +390,7 @@ const v=document.getElementById('vsl'), b=document.getElementById('ativarSom');
 b.onclick=()=>{document.getElementById('vslBox').classList.remove('fechado');v.muted=false;v.loop=false;v.currentTime=0;v.play();b.remove();};
 (()=>{const z=n=>String(n).padStart(2,'0');const d=new Date();document.getElementById('hoje').textContent=z(d.getDate())+'/'+z(d.getMonth()+1)+'/'+d.getFullYear();
 let fim;try{fim=+sessionStorage.getItem('somFim')}catch(e){}if(!fim||fim<Date.now()){fim=Date.now()+15*60e3;try{sessionStorage.setItem('somFim',fim)}catch(e){}}
-const t=()=>{const n=new Date(),m=new Date(n);m.setHours(24,0,0,0);let r=Math.max(0,(m-n)/1e3|0);document.getElementById('cdDia').textContent=z(r/3600|0)+'h '+z(r%3600/60|0)+'m '+z(r%60)+'s';
-let q=Math.max(0,(fim-Date.now())/1e3|0);document.getElementById('cdMin').textContent=z(q/60|0)+':'+z(q%60);};t();setInterval(t,1000);})();
+const t=()=>{let q=Math.max(0,(fim-Date.now())/1e3|0);document.getElementById('cdMin').textContent=z(q/60|0)+':'+z(q%60);};t();setInterval(t,1000);})();
 const tr=document.getElementById('trilho');Promise.all([...tr.querySelectorAll('img')].map(i=>i.decode?i.decode().catch(()=>{}):0)).then(()=>tr.classList.add('on'));setTimeout(()=>tr.classList.add('on'),2500);
 const pop=document.getElementById('pop');
 document.getElementById('abrirPop').onclick=()=>pop.classList.add('on');
