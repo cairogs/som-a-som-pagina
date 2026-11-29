@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Som a Som — +150 atividades para ajudar seu filho a parar de trocar letras na fala</title>
+<meta name="description" content="Teste rápido por idade + 150 atividades ilustradas para treinar em casa os sons que seu filho troca, 10 minutos por dia.">
+<meta name="theme-color" content="#2457D6">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--azul:#2457D6;--azul-esc:#163A9C;--azul-claro:#E8EFFF;--amarelo:#FFC83D;--amarelo-esc:#E5A800;--verde:#3FD0A4;--verde-esc:#169B74;--texto:#16213E;--suave:#55617F;--borda:#DCE4F7;--fundo:#F4F7FF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Nunito,system-ui,sans-serif;color:var(--texto);background:#fff;font-weight:700;-webkit-font-smoothing:antialiased}
+img,video{max-width:100%;display:block}
+.wrap{max-width:520px;margin:0 auto;padding:0 18px}
+section{padding:44px 0}
+.alt{background:var(--fundo)}
+.rot{display:inline-block;background:var(--azul-claro);color:var(--azul);font-size:13px;font-weight:900;padding:6px 12px;border-radius:99px;margin-bottom:12px}
+h1{font-size:29px;line-height:1.12;font-weight:900;text-align:center}
+h2{font-size:25px;line-height:1.15;font-weight:900;text-align:center;margin-bottom:10px}
+.mark{background:var(--amarelo);padding:0 6px;border-radius:6px}
+.sub{font-size:16px;color:var(--suave);line-height:1.45;margin:10px 0 18px;text-align:center}
+.centro{text-align:center}
+.cta{display:block;text-align:center;background:var(--amarelo);color:var(--texto);font-weight:900;font-size:18px;padding:18px 14px;border-radius:18px;text-decoration:none;box-shadow:0 5px 0 var(--amarelo-esc);margin-top:16px;animation:pulso 1.8s infinite}
+@keyframes pulso{50%{transform:scale(1.03)}}
+.link2{display:block;text-align:center;margin-top:12px;color:var(--azul);font-weight:900;text-decoration:none;font-size:15px}
+.nota{text-align:center;font-size:13px;color:var(--suave);margin-top:10px}
+/* hero */
+.topo{padding:26px 0 36px}
+.logo{display:flex;align-items:center;justify-content:center;gap:8px;font-weight:900;font-size:20px;color:var(--azul);margin-bottom:4px}
+.logo i{font-style:normal;background:var(--azul);border-radius:12px;width:34px;height:34px;display:grid;place-items:center;font-size:19px}
+.linha{text-align:center;font-size:13px;color:var(--suave);margin-bottom:16px}
+.vsl{position:relative;border-radius:24px;overflow:hidden;background:#0E1B45;aspect-ratio:9/16;max-height:620px;margin:18px auto 0;box-shadow:0 16px 36px rgba(22,58,156,.25)}
+.vsl video{width:100%;height:100%;object-fit:cover}
+.vsl .som{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);background:var(--amarelo);border:0;font:inherit;font-weight:900;font-size:15px;padding:12px 18px;border-radius:99px;cursor:pointer;box-shadow:0 4px 0 var(--amarelo-esc)}
+.lista{list-style:none;display:grid;gap:10px;margin:18px 0 4px}
+.lista li{display:flex;gap:10px;font-size:16px;align-items:flex-start}
+.lista li b{color:var(--verde-esc)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:20px}
+.stats div{background:var(--fundo);border-radius:16px;padding:10px 4px;text-align:center;font-size:11px;color:var(--suave)}
+.stats b{display:block;font-size:22px;color:var(--azul)}
+/* carrossel */
+.carrossel{overflow:hidden;margin:6px -18px 4px;padding:6px 0 12px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.trilho{display:flex;gap:12px;width:max-content;animation:rolar 22s linear infinite;pointer-events:none}
+.trilho figure{flex:0 0 220px;background:#fff;border:2px solid var(--borda);border-radius:22px;overflow:hidden}
+.trilho figure img{aspect-ratio:390/700;object-fit:cover;object-position:top;width:100%}
+.trilho figcaption{font-size:13px;color:var(--suave);padding:8px 10px;text-align:center}
+@keyframes rolar{to{transform:translateX(calc(-50% - 6px))}}
+/* passos app */
+.passos{display:grid;gap:14px;margin-top:16px}
+.passo{background:#fff;border:2px solid var(--borda);border-radius:22px;padding:14px;display:flex;gap:14px;align-items:center}
+.passo img{width:96px;border-radius:14px;border:2px solid var(--borda);aspect-ratio:390/600;object-fit:cover;object-position:top}
+.passo b{display:block;font-size:13px;color:var(--azul);text-transform:uppercase;letter-spacing:.5px}
+.passo span{font-size:17px;font-weight:900}
+/* dor */
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.cards div{background:#fff;border:2px solid var(--borda);border-radius:18px;padding:14px;font-size:14px;line-height:1.35}
+.cards div b{display:block;font-size:26px;margin-bottom:6px}
+.destaque{background:var(--azul);color:#fff;border-radius:20px;padding:18px;text-align:center;margin-top:16px;font-size:16px;line-height:1.45}
+.destaque small{display:block;font-size:12px;opacity:.8;margin-top:8px}
+/* comparativo */
+.comp{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.comp>div{border-radius:20px;padding:14px}
+.comp .sem{background:#FFF1EB;border:2px solid #FFD4C2}
+.comp .com{background:#E9FBF4;border:2px solid var(--verde)}
+.comp h3{font-size:15px;font-weight:900;margin-bottom:8px;text-align:center}
+.comp ul{list-style:none;display:grid;gap:8px;font-size:13px;line-height:1.35}
+/* pra você */
+.check{list-style:none;display:grid;gap:10px;margin-top:14px}
+.check li{background:#fff;border:2px solid var(--borda);border-radius:16px;padding:13px 14px;font-size:15px}
+.regra{text-align:center;margin-top:14px;font-size:16px}
+/* método */
+.metodo{display:grid;gap:10px;margin-top:16px;counter-reset:m}
+.metodo div{display:flex;gap:12px;align-items:center;background:#fff;border-radius:18px;padding:12px 14px;border:2px solid var(--borda)}
+.metodo div:before{counter-increment:m;content:counter(m);min-width:40px;height:40px;border-radius:12px;background:var(--amarelo);display:grid;place-items:center;font-weight:900;font-size:18px}
+.metodo small{display:block;color:var(--suave);font-size:13px;font-weight:700}
+/* o que vem */
+.bloco{background:#fff;border:2px solid var(--borda);border-radius:20px;padding:16px;margin-top:12px}
+.bloco h3{font-size:17px;font-weight:900;display:flex;justify-content:space-between;gap:8px}
+.bloco h3 span{color:var(--azul);white-space:nowrap}
+.bloco ul{list-style:none;margin-top:8px;display:grid;gap:5px;font-size:14px;color:var(--suave)}
+.figs{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:10px}
+.figs img{border-radius:10px;border:1px solid var(--borda)}
+/* bônus */
+.bonus{display:grid;gap:10px;margin-top:14px}
+.bonus div{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#fff;border:2px dashed var(--amarelo);border-radius:16px;padding:13px 14px;font-size:15px}
+.bonus s{color:#A0A8BC;font-size:13px;display:block;text-align:right}
+.bonus em{font-style:normal;color:var(--verde-esc);font-weight:900}
+.bonus2{display:grid;gap:12px;margin-top:14px}
+.bonus2>div{display:flex;gap:12px;background:#fff;border:2px dashed var(--amarelo);border-radius:18px;padding:12px;align-items:center}
+.bonus2 img{width:78px;border-radius:10px;border:1px solid var(--borda);aspect-ratio:240/340;object-fit:cover;object-position:top;flex:none}
+.bonus2 b{display:block;font-size:15px}.bonus2 small{display:block;color:var(--suave);font-size:13px;margin:3px 0 6px;line-height:1.35}
+.bonus2 s{color:#A0A8BC;font-size:13px}.bonus2 em{font-style:normal;color:var(--verde-esc);font-weight:900}
+/* planos */
+.planos{display:grid;gap:18px;margin-top:18px}
+.plano{border:2px solid var(--borda);border-radius:24px;padding:22px;background:#fff;position:relative}
+.plano h3{font-size:20px;font-weight:900}
+.plano ul{list-style:none;display:grid;gap:8px;font-size:15px;margin:12px 0 14px}
+.plano li.nao{color:#A0A8BC;text-decoration:line-through}
+.plano .obs{font-size:13px;color:var(--suave);margin-bottom:12px}
+.preco{font-size:40px;font-weight:900;color:var(--azul)}
+.preco small{font-size:15px;color:var(--suave);font-weight:800}
+.plano.premium{border:3px solid var(--azul);box-shadow:0 14px 34px rgba(36,87,214,.18)}
+.tag{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--amarelo);font-weight:900;font-size:12px;padding:6px 14px;border-radius:99px;white-space:nowrap}
+.valor{background:var(--fundo);border-radius:14px;padding:12px;font-size:14px;margin-bottom:10px}
+.valor p{display:flex;justify-content:space-between;padding:3px 0;color:var(--suave)}
+.valor p.tot{border-top:1px solid var(--borda);margin-top:4px;padding-top:7px;color:var(--texto);font-weight:900}
+.de{color:var(--suave);text-decoration:line-through;font-size:16px}
+.economia{display:inline-block;background:#E9FBF4;color:var(--verde-esc);font-size:13px;font-weight:900;padding:4px 10px;border-radius:99px;margin-left:6px}
+.btn-basico{display:block;width:100%;text-align:center;border:2px solid var(--borda);border-radius:16px;padding:15px;font:inherit;font-weight:900;color:var(--suave);background:#fff;cursor:pointer;font-size:16px}
+/* como funciona */
+.tres{display:grid;gap:10px;margin-top:14px}
+.tres div{display:flex;gap:12px;align-items:center;background:#fff;border-radius:16px;padding:12px 14px;border:2px solid var(--borda);font-size:15px}
+.tres b{font-size:24px}
+.garantia .selo{width:120px;height:120px;border-radius:50%;background:var(--verde);color:#fff;display:grid;place-items:center;margin:0 auto 14px;font-weight:900;font-size:15px;line-height:1.1;text-align:center;box-shadow:0 0 0 8px #E9FBF4}
+.faq details{border-bottom:2px solid #EEF2FB;padding:15px 0}
+.faq summary{font-size:16px;font-weight:900;cursor:pointer;list-style:none}
+.faq summary::after{content:"+";float:right;color:var(--azul)}
+.faq details[open] summary::after{content:"–"}
+.faq p{color:var(--suave);font-size:15px;line-height:1.5;margin-top:8px}
+footer{text-align:center;font-size:12px;color:var(--suave);padding:24px 0 32px}
+/* popup */
+.pop{position:fixed;inset:0;background:rgba(10,20,50,.6);display:none;align-items:center;justify-content:center;z-index:50;padding:16px}
+.pop.on{display:flex}
+.pop .box{background:#fff;border-radius:26px;max-width:420px;width:100%;padding:24px;text-align:center;position:relative;border:4px solid var(--amarelo)}
+.pop .x{position:absolute;top:10px;right:14px;font-size:22px;background:none;border:0;cursor:pointer;color:var(--suave)}
+.pop h3{font-size:24px;font-weight:900;margin-bottom:6px}
+.pop .por{font-size:42px;font-weight:900;color:var(--azul)}
+.pop ul{list-style:none;text-align:left;display:grid;gap:6px;margin:12px 0 4px;font-size:15px}
+.pop .semb{display:block;margin-top:14px;font-size:14px;color:var(--suave)}
+</style>
+</head>
+<body>
+
+<!-- 1. TOPO -->
+<header class="topo">
+  <div class="wrap">
+    <div class="centro"><span class="rot">Para pais de crianças que trocam sons na fala</span></div>
+    <div class="logo"><i>🚀</i>Som a Som</div>
+    <p class="linha">App + atividades ilustradas + jogos</p>
+    <h1><span class="mark">+150 atividades</span> para ajudar seu filho a parar de trocar letras na fala</h1>
+    <p class="sub">Pare de procurar dica solta na internet. O app mostra se a troca é normal para a idade e entrega o treino certo, 10 minutos por dia.</p>
+
+    <!-- MINI VSL (mockup) -->
+    <div class="vsl">
+      <video id="vsl" src="vsl.mp4" poster="vsl-capa.jpg" playsinline muted autoplay loop preload="metadata"></video>
+      <button class="som" id="ativarSom">🔊 Toque para ouvir</button>
+    </div>
+
+    <ul class="lista">
+      <li><b>✓</b>Teste rápido: a troca é normal para a idade?</li>
+      <li><b>✓</b>120 atividades com figuras nos 8 sons mais trocados</li>
+      <li><b>✓</b>20 jogos de rima e sílaba + 10 historinhas</li>
+      <li><b>✓</b>Relatório para levar ao fono</li>
+    </ul>
+    <a class="cta" href="#bonus">QUERO O SOM A SOM</a>
+    <a class="link2" href="#planos">Ver a oferta · acesso na hora</a>
+    <a class="link2" href="#maleta">Ver tudo o que vem no app ↓</a>
+    <div class="stats">
+      <div><b>150</b>atividades</div><div><b>8</b>sons</div><div><b>10</b>min/dia</div><div><b>7</b>dias de garantia</div>
+    </div>
+    <p class="nota">O acesso chega no seu e-mail logo após o pagamento.</p>
+  </div>
+</header>
+
+<!-- 2. VEJA POR DENTRO -->
+<section class="alt">
+  <div class="wrap">
+    <h2>Veja por dentro antes de comprar</h2>
+    <p class="sub">Telas reais do app</p>
+    <div class="carrossel"><div class="trilho">
+<figure><img src="tela-detector.jpg" alt="Detector por idade"><figcaption>Teste: é normal para a idade?</figcaption></figure>
+      <figure><img src="tela-trilha.jpg" alt="Trilha do som"><figcaption>15 palavras por som, em 3 níveis</figcaption></figure>
+      <figure><img src="tela-ouvir.jpg" alt="Ouvir a palavra"><figcaption>O app fala a palavra</figcaption></figure>
+      <figure><img src="tela-jogo.jpg" alt="Jogo"><figcaption>Jogo: toque na figura certa</figcaption></figure>
+      <figure><img src="tela-progresso.jpg" alt="Progresso"><figcaption>Estrelinhas e relatório</figcaption></figure>
+<figure aria-hidden="true"><img src="tela-detector.jpg" alt="Detector por idade"><figcaption>Teste: é normal para a idade?</figcaption></figure>
+      <figure aria-hidden="true"><img src="tela-trilha.jpg" alt="Trilha do som"><figcaption>15 palavras por som, em 3 níveis</figcaption></figure>
+      <figure aria-hidden="true"><img src="tela-ouvir.jpg" alt="Ouvir a palavra"><figcaption>O app fala a palavra</figcaption></figure>
+      <figure aria-hidden="true"><img src="tela-jogo.jpg" alt="Jogo"><figcaption>Jogo: toque na figura certa</figcaption></figure>
+      <figure aria-hidden="true"><img src="tela-progresso.jpg" alt="Progresso"><figcaption>Estrelinhas e relatório</figcaption></figure>
+    </div></div>
+    <a class="cta" href="#planos">QUERO ESSE APP</a>
+  </div>
+</section>
+
+<!-- 3. O APP POR DENTRO -->
+<section>
+  <div class="wrap">
+    <h2>Do teste ao treino, sem você precisar ser fono</h2>
+    <div class="passos">
+      <div class="passo"><img src="tela-detector.jpg" alt=""><div><b>1. Teste</b><span>Marque a idade e a troca</span></div></div>
+      <div class="passo"><img src="tela-trilha.jpg" alt=""><div><b>2. Treine</b><span>O app monta a trilha do som certo</span></div></div>
+      <div class="passo"><img src="tela-jogo.jpg" alt=""><div><b>3. Brinque</b><span>Ele joga e ganha estrelinha</span></div></div>
+      <div class="passo"><img src="tela-progresso.jpg" alt=""><div><b>4. Acompanhe</b><span>O relatório sai pronto pro fono</span></div></div>
+    </div>
+    <p class="nota">Funciona no celular, sem baixar nada. O progresso fica salvo só no seu aparelho.</p>
+  </div>
+</section>
+
+<!-- 4. VOCÊ SE IDENTIFICA? -->
+<section class="alt">
+  <div class="wrap">
+    <h2>Ninguém ensina os pais a ajudar na fala em casa.</h2>
+    <div class="cards">
+      <div><b>😟</b>Você não sabe se a troca é “da idade” ou se está deixando passar.</div>
+      <div><b>😶</b>Os coleguinhas não entendem, e ele prefere ficar quieto.</div>
+      <div><b>📱</b>Dica solta na internet, mas nenhum passo a passo.</div>
+      <div><b>⏳</b>A fila do fono é longa e você queria ajudar desde já.</div>
+    </div>
+    <div class="destaque">
+      Em um estudo brasileiro, <b>15 em cada 100 crianças</b> avaliadas tinham desvio fonológico, com mais casos entre 4 e 6 anos.
+      <small>Fonte: Revista CoDAS (Sociedade Brasileira de Fonoaudiologia).</small>
+    </div>
+  </div>
+</section>
+
+<!-- 5. O QUE MUDA -->
+<section>
+  <div class="wrap">
+    <h2>O que muda já na primeira semana</h2>
+    <div class="comp">
+      <div class="sem"><h3>❌ Sem o app</h3><ul><li>Fica na dúvida se é normal</li><li>Corrige toda hora e ele trava</li><li>Treino sem ordem nem rotina</li><li>Chega no fono sem saber explicar</li></ul></div>
+      <div class="com"><h3>✅ Com o Som a Som</h3><ul><li>Resposta por idade em 2 minutos</li><li>Treino brincando, com estrelinha</li><li>Missão de 10 minutos por dia</li><li>Relatório pronto para a consulta</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. É PRA VOCÊ QUE… -->
+<section class="alt">
+  <div class="wrap">
+    <h2>É pra você que…</h2>
+    <ul class="check">
+      <li>☐ Tem filho de 2 a 7 anos que troca ou “engole” sons</li>
+      <li>☐ Ouve “isso passa” mas quer ter certeza</li>
+      <li>☐ Está na fila do fono e quer começar já</li>
+      <li>☐ Já faz fono e quer praticar em casa</li>
+      <li>☐ Tem pouco tempo e precisa de algo curtinho</li>
+    </ul>
+    <p class="regra">Se você marcou <b>pelo menos 2</b>, o Som a Som foi feito para você.</p>
+  </div>
+</section>
+
+<!-- 7. MÉTODO -->
+<section>
+  <div class="wrap">
+    <h2>Método Som a Som</h2>
+    <p class="sub">Tudo na ordem que seu filho precisa</p>
+    <div class="metodo">
+      <div><span>Descobrir<small>O teste por idade aponta o som certo</small></span></div>
+      <div><span>Ouvir<small>O app fala a palavra, ele escuta</small></span></div>
+      <div><span>Repetir<small>Ele fala com você, sem pressão</small></span></div>
+      <div><span>Brincar<small>Jogo, frase e historinha fixam o som</small></span></div>
+      <div><span>Acompanhar<small>Estrelinhas e relatório mostram a evolução</small></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. O QUE VEM -->
+<section class="alt" id="maleta">
+  <div class="wrap">
+    <h2>+150 atividades, separadas por som</h2>
+    <div class="bloco"><h3>Treino dos 8 sons <span>120 atividades</span></h3>
+      <ul><li>T/K · R fraco · L e LH · R forte (15 cada)</li><li>S e Z · X e J · P/B, F/V, T/D · Encontros PR, BL… (15 cada)</li><li>Cada uma: ouvir, repetir, jogo e frase</li></ul>
+      <div class="figs"><img src="f1.webp" alt=""><img src="f2.webp" alt=""><img src="f3.webp" alt=""><img src="f4.webp" alt=""><img src="f5.webp" alt=""></div>
+    </div>
+    <div class="bloco"><h3>Jogos de rima e sílaba <span>20 jogos</span></h3><ul><li>Preparam para a alfabetização, sem tela</li></ul></div>
+    <div class="bloco"><h3>Historinhas <span>10 histórias</span></h3><ul><li>Cada uma repete o som treinado; o app lê em voz alta</li></ul></div>
+    <a class="cta" href="#planos">QUERO AS 150 ATIVIDADES</a>
+    <a class="link2" href="#planos">Ver a oferta</a>
+  </div>
+</section>
+
+<!-- 9. BÔNUS -->
+<section id="bonus">
+  <div class="wrap">
+    <h2>Isso já seria suficiente.</h2>
+    <p class="sub">Mas no plano completo você ainda leva <b>6 bônus</b>:</p>
+    <div class="bonus2">
+      <div><img src="b-crianca.jpg" alt=""><div><b>🧒 Modo Criança com voz de verdade</b><small>Seu filho aperta o botão e ouve cada palavra, frase e historinha gravada com voz de verdade, quantas vezes quiser.</small><span><s>R$ 24,90</s> <em>Grátis</em></span></div></div>
+      <div><img src="b-teste.jpg" alt=""><div><b>🔍 Teste “é normal para a idade?”</b><small>Descubra em 2 minutos se a troca é esperada ou se já vale procurar fono.</small><span><s>R$ 19,90</s> <em>Grátis</em></span></div></div>
+      <div><img src="b-cartoes.jpg" alt=""><div><b>🖨️ 120 cartões ilustrados para imprimir</b><small>Todas as figuras em PDF para brincar longe da tela: no carro, na mesa, na fila.</small><span><s>R$ 27,00</s> <em>Grátis</em></span></div></div>
+      <div><img src="b-guia.jpg" alt=""><div><b>💬 Guia “O que falar quando ele erra”</b><small>Frases prontas para corrigir sem envergonhar, e o que nunca dizer.</small><span><s>R$ 19,90</s> <em>Grátis</em></span></div></div>
+      <div><img src="b-escola.jpg" alt=""><div><b>🏫 Kit Escola + relatório para o fono</b><small>Bilhete pronto para a professora, ficha de observação e relatório do treino.</small><span><s>R$ 17,90</s> <em>Grátis</em></span></div></div>
+      <div><img src="b-rotina.jpg" alt=""><div><b>📅 Rotina de 30 dias + quadro de recompensas</b><small>O mês planejado e o quadro de estrelinhas para colar na geladeira.</small><span><s>R$ 14,90</s> <em>Grátis</em></span></div></div>
+    </div>
+    <p class="nota">Total em bônus: R$ 124,50</p>
+  </div>
+</section>
+
+<!-- 10. PLANOS -->
+<section class="alt" id="planos">
+  <div class="wrap">
+    <h2>Escolha a <span class="mark">melhor oferta</span></h2>
+    <div class="planos">
+      <div class="plano premium">
+        <span class="tag">⭐ Mais escolhido · melhor negócio</span>
+        <h3>Som a Som Completo</h3>
+        <ul>
+          <li>✅ As 150 atividades (8 sons, jogos e historinhas)</li>
+          <li>✅ Bônus 1: Modo Criança com voz de verdade</li>
+          <li>✅ Bônus 2: Teste “é normal para a idade?”</li>
+          <li>✅ Bônus 3: 120 cartões para imprimir</li>
+          <li>✅ Bônus 4: Guia “O que falar quando ele erra”</li>
+          <li>✅ Bônus 5: Kit Escola + relatório para o fono</li>
+          <li>✅ Bônus 6: Rotina de 30 dias + quadro de recompensas</li>
+          <li>✅ Acesso vitalício e atualizações</li>
+        </ul>
+        <div class="valor">
+          <p><span>150 atividades no app</span><span>R$ 47,00</span></p>
+          <p><span>6 bônus</span><span>R$ 124,50</span></p>
+          <p class="tot"><span>Total</span><span>R$ 171,50</span></p>
+        </div>
+        <div class="de">De R$ 97,00</div>
+        <div class="preco">R$ 29,90 <small>pagamento único</small></div>
+        <span class="economia">Você economiza R$ 67,10</span>
+        <a class="cta" href="LINK_CAKTO_PREMIUM">SIM! QUERO O COMPLETO</a>
+        <p class="nota">Acesso liberado em minutos · Pix ou cartão</p>
+      </div>
+      <div class="plano">
+        <h3>Plano Básico</h3>
+        <ul>
+          <li>✅ As 150 atividades no app (8 sons, jogos e historinhas)</li>
+          <li>✅ Garantia de 7 dias</li>
+          <li class="nao">Modo Criança com voz de verdade</li>
+          <li class="nao">Teste por idade</li>
+          <li class="nao">120 cartões para imprimir</li>
+          <li class="nao">Guia “O que falar quando ele erra”</li>
+          <li class="nao">Kit Escola e relatório para o fono</li>
+          <li class="nao">Rotina de 30 dias</li>
+        </ul>
+        <p class="obs">Só as atividades, com a voz do celular e sem os 6 bônus.</p>
+        <div class="preco">R$ 10 <small>pagamento único</small></div>
+        <button class="btn-basico" id="abrirPop">Quero só o básico</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 11. COMO FUNCIONA -->
+<section>
+  <div class="wrap">
+    <h2>Como funciona</h2>
+    <div class="tres">
+      <div><b>1</b>Finalize a compra no Pix ou cartão</div>
+      <div><b>2</b>Receba o link de acesso no e-mail</div>
+      <div><b>3</b>Abra no celular e faça o teste</div>
+    </div>
+  </div>
+</section>
+
+<!-- 12. GARANTIA -->
+<section class="garantia alt">
+  <div class="wrap centro">
+    <div class="selo">7 DIAS<br>DE GARANTIA</div>
+    <h2>Risco zero</h2>
+    <p class="sub">Se não gostar, devolvemos 100% do valor em até 7 dias. Sem perguntas.</p>
+  </div>
+</section>
+
+<!-- 13. FAQ -->
+<section class="faq">
+  <div class="wrap">
+    <h2>Perguntas frequentes</h2>
+    <details><summary>Para qual idade serve?</summary><p>Para crianças de 2 a 7 anos que trocam, omitem ou distorcem sons. O teste ajusta a orientação pela idade.</p></details>
+    <details><summary>Substitui o fonoaudiólogo?</summary><p>Não. É um treino em casa, com brincadeiras. Se o teste indicar atenção ou você não perceber evolução, procure um fonoaudiólogo. O relatório do app ajuda nessa conversa.</p></details>
+    <details><summary>Meu filho já faz fono. Serve?</summary><p>Sim. Ajuda a praticar em casa entre as sessões. Mostre o app ao profissional que acompanha seu filho.</p></details>
+    <details><summary>Preciso baixar alguma coisa?</summary><p>Não. O app abre direto no navegador do celular ou do computador.</p></details>
+    <details><summary>Quanto tempo por dia?</summary><p>10 minutos. Cada missão tem 4 etapas curtas: ouvir, repetir, jogo e frase.</p></details>
+    <details><summary>Os dados do meu filho ficam na internet?</summary><p>Não. O progresso fica salvo só no seu aparelho.</p></details>
+    <details><summary>O pagamento é único? E se eu não gostar?</summary><p>Sim, pagamento único, sem mensalidade. E você tem 7 dias de garantia.</p></details>
+    <a class="cta" href="#planos">QUERO O SOM A SOM</a>
+    <p class="nota">+150 atividades + 6 bônus por R$ 29,90</p>
+  </div>
+</section>
+
+<footer>© 2026 GMZ Digital. Todos os direitos reservados.</footer>
+
+<div class="pop" id="pop">
+  <div class="box">
+    <button class="x" id="fecharPop" aria-label="Fechar">×</button>
+    <h3>ESPERA! Leve os 6 bônus</h3>
+    <p style="color:var(--suave)">Sem o teste por idade, você continua sem saber se a troca é normal.</p>
+    <ul>
+      <li>✅ Modo Criança com voz de verdade</li>
+      <li>✅ Teste “é normal para a idade?”</li>
+      <li>✅ 120 cartões para imprimir</li>
+      <li>✅ Guia + Kit Escola + rotina de 30 dias</li>
+    </ul>
+    <div class="de">de R$ 29,90</div>
+    <div class="por">R$ 19,90</div>
+    <p class="nota" style="margin:0">Só R$ 9,90 a mais que o Básico</p>
+    <a class="cta" href="LINK_CAKTO_OFERTA_ESPECIAL">SIM! QUERO OS BÔNUS</a>
+    <a class="semb" href="LINK_CAKTO_BASICO">Continuar sem os bônus por R$ 10</a>
+  </div>
+</div>
+
+<script>
+const v=document.getElementById('vsl'), b=document.getElementById('ativarSom');
+b.onclick=()=>{v.muted=false;v.loop=false;v.currentTime=0;v.play();b.remove();};
+const pop=document.getElementById('pop');
+document.getElementById('abrirPop').onclick=()=>pop.classList.add('on');
+document.getElementById('fecharPop').onclick=()=>pop.classList.remove('on');
+pop.onclick=e=>{if(e.target===pop)pop.classList.remove('on');};
+</script>
+</body>
+</html>
