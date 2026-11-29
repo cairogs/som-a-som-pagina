@@ -60,6 +60,17 @@ h2{font-size:25px;line-height:1.15;font-weight:900;text-align:center;margin-bott
 .trilho figure img{aspect-ratio:390/700;object-fit:cover;object-position:top;width:100%}
 .trilho figcaption{font-size:13px;color:var(--suave);padding:8px 10px;text-align:center}
 @keyframes rolar{from{transform:translate3d(0,0,0)}to{transform:translate3d(-33.3333%,0,0)}}
+/* demo funções */
+.demo{margin-top:16px}
+.cel{width:210px;margin:0 auto;border:7px solid #0E1B45;border-radius:30px;overflow:hidden;background:#fff;aspect-ratio:720/1558;box-shadow:0 14px 30px rgba(22,58,156,.25)}
+.cel video{width:100%;height:100%;object-fit:cover;display:block}
+.dica{text-align:center;font-size:13px;color:var(--suave);font-weight:700;margin:12px 0 8px}
+.fns{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.fn{background:#fff;border:2px solid var(--borda);border-radius:18px;padding:12px 10px;text-align:left;font:inherit;cursor:pointer;color:var(--texto);transition:.2s}
+.fn b{display:block;font-size:12px;color:var(--azul);text-transform:uppercase;letter-spacing:.5px}
+.fn span{display:block;font-size:14px;font-weight:900;line-height:1.25;margin-top:2px}
+.fn.on{border-color:var(--azul);background:var(--azul);color:#fff;box-shadow:0 5px 0 #0E1B45}
+.fn.on b{color:var(--amarelo)}
 /* passos app */
 .passos{display:grid;gap:14px;margin-top:16px}
 .passo{background:#fff;border:2px solid var(--borda);border-radius:22px;padding:14px;display:flex;gap:14px;align-items:center}
@@ -178,11 +189,10 @@ footer{text-align:center;font-size:12px;color:var(--suave);padding:24px 0 32px}
 <section>
   <div class="wrap">
     <h2>Do teste ao treino, sem você precisar ser fono</h2>
-    <div class="passos">
-      <div class="passo"><img src="tela-detector.jpg" alt=""><div><b>1. Teste</b><span>Marque a idade e a troca</span></div></div>
-      <div class="passo"><img src="tela-trilha.jpg" alt=""><div><b>2. Treine</b><span>O app monta a trilha do som certo</span></div></div>
-      <div class="passo"><img src="tela-jogo.jpg" alt=""><div><b>3. Brinque</b><span>Ele joga e ganha estrelinha</span></div></div>
-      <div class="passo"><img src="tela-progresso.jpg" alt=""><div><b>4. Acompanhe</b><span>O relatório sai pronto pro fono</span></div></div>
+    <div class="demo">
+      <div class="cel"><video id="demoV" src="f-teste.mp4" muted autoplay loop playsinline preload="auto"></video></div>
+      <p class="dica">👇 Toque em cada passo para ver</p>
+      <div class="fns"><button class="fn on" data-v="f-teste.mp4"><b>1. Teste</b><span>Marque a idade e a troca</span></button><button class="fn" data-v="f-treine.mp4"><b>2. Treine</b><span>O app monta a trilha do som certo</span></button><button class="fn" data-v="f-brinque.mp4"><b>3. Brinque</b><span>Ele joga e ganha estrelinha</span></button><button class="fn" data-v="f-acompanhe.mp4"><b>4. Acompanhe</b><span>O relatório sai pronto pro fono</span></button></div>
     </div>
     <p class="nota">Funciona no celular, sem baixar nada. O progresso fica salvo só no seu aparelho.</p>
   </div>
@@ -391,6 +401,7 @@ b.onclick=()=>{document.getElementById('vslBox').classList.remove('fechado');v.m
 (()=>{const z=n=>String(n).padStart(2,'0');const d=new Date();document.getElementById('hoje').textContent=z(d.getDate())+'/'+z(d.getMonth()+1)+'/'+d.getFullYear();
 let fim;try{fim=+sessionStorage.getItem('somFim')}catch(e){}if(!fim||fim<Date.now()){fim=Date.now()+15*60e3;try{sessionStorage.setItem('somFim',fim)}catch(e){}}
 const t=()=>{let q=Math.max(0,(fim-Date.now())/1e3|0);document.getElementById('cdMin').textContent=z(q/60|0)+':'+z(q%60);};t();setInterval(t,1000);})();
+document.querySelectorAll('.fn').forEach(b=>b.onclick=()=>{document.querySelectorAll('.fn').forEach(x=>x.classList.remove('on'));b.classList.add('on');const dv=document.getElementById('demoV');dv.src=b.dataset.v;dv.play().catch(()=>{});});
 const tr=document.getElementById('trilho');Promise.all([...tr.querySelectorAll('img')].map(i=>i.decode?i.decode().catch(()=>{}):0)).then(()=>tr.classList.add('on'));setTimeout(()=>tr.classList.add('on'),2500);
 const pop=document.getElementById('pop');
 document.getElementById('abrirPop').onclick=()=>pop.classList.add('on');
