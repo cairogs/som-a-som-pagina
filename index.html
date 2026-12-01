@@ -180,8 +180,26 @@ footer{text-align:center;font-size:12px;color:var(--suave);padding:24px 0 32px}
 .pop .semb{display:block;margin-top:14px;font-size:14px;color:var(--suave)}
 </style>
 <script>try{history.scrollRestoration='manual'}catch(e){}if(location.hash)history.replaceState(null,'',location.pathname+location.search);addEventListener('load',()=>setTimeout(()=>scrollTo(0,0),0));</script>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1702064544999097');
+fbq('track', 'PageView');
+</script>
+<!-- End Meta Pixel Code -->
 </head>
 <body>
+<!-- Meta Pixel fallback -->
+<noscript><img height="1" width="1" style="display:none" alt=""
+src="https://www.facebook.com/tr?id=1702064544999097&ev=PageView&noscript=1"
+></noscript>
 
 <!-- 0. URGÊNCIA -->
 <div class="urg2">OFERTA VÁLIDA SOMENTE HOJE, <span id="hoje"></span><small>Termina em <span id="cdMin">15:00</span></small></div>
